@@ -1,4 +1,4 @@
-# Applications #
+http://smarthomeozhk[http://smarthomeozhk]# Applications #
   * [ansible](https://github.com/ekarak/ansible) (via Thrift4OZW) - A home automation scripting framework for ruby
   * [openzwave-control-panel](https://github.com/OpenZWave/open-zwave-control-panel) - Web-based interface for managing and monitoring Z-Wave networks
   * [Open Source Automation](http://www.opensourceautomation.com) - Extensible automation platform (Windows only)
